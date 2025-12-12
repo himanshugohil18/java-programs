@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Himanshu – AI & Full-Stack Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Smooth scroll + basic fade-in animation */
+    html {
+      scroll-behavior: smooth;
+    }
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-40 bg-slate-50/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <!-- Logo / Name -->
+      <a href="#top" class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-xl bg-slate-900 text-white flex items-center justify-center text-xs font-semibold">
+          HG
+        </div>
+        <span class="font-semibold tracking-tight">Himanshu Gohil</span>
+      </a>
+
+      <!-- Nav links -->
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="hover:text-slate-600">About</a>
+        <a href="#skills" class="hover:text-slate-600">Skills</a>
+        <a href="#projects" class="hover:text-slate-600">Projects</a>
+        <a href="#experience" class="hover:text-slate-600">Experience</a>
+        <a href="#contact" class="hover:text-slate-600">Contact</a>
+      </nav>
+
+      <!-- CTA -->
+      <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900 text-slate-50 text-sm font-medium hover:bg-slate-800 transition">
+        Let’s Work
+      </a>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-6xl mx-auto px-4 pt-10 pb-20 space-y-24">
+    <!-- HERO SECTION -->
+    <section class="grid lg:grid-cols-2 gap-10 items-center fade-in">
+      <!-- Left content -->
+      <div class="space-y-6">
+        <span class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-600">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          Open to AI / Cloud Roles
+        </span>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight">
+          I build fast, clean<br class="hidden sm:block" />
+          <span class="bg-gradient-to-r from-slate-900 to-slate-500 bg-clip-text text-transparent">
+            AI-powered web experiences.
+          </span>
+        </h1>
+
+        <p class="text-sm sm:text-base text-slate-600 max-w-xl">
+          MCA (AI/ML) student & MERN developer focused on scalable software engineering.
+          I combine <strong>full-stack dev</strong>, <strong>cloud</strong> and <strong>AI tooling</strong> to ship
+          real-world applications that feel as polished as top SaaS products.
+        </p>
+
+        <!-- CTA buttons -->
+        <div class="flex flex-wrap gap-3">
+          <a href="#projects" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900 text-slate-50 text-sm font-medium hover:bg-slate-800 transition">
+            View Projects
+            <span>↗</span>
+          </a>
+          <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 text-sm font-medium hover:bg-slate-100 transition">
+            Contact Me
+          </a>
+        </div>
+
+        <!-- Quick stats -->
+        <div class="grid grid-cols-3 gap-4 pt-4 text-xs sm:text-sm">
+          <div>
+            <p class="font-semibold">MERN + AI</p>
+            <p class="text-slate-500">End-to-end web apps</p>
+          </div>
+          <div>
+            <p class="font-semibold">DSA + System Design</p>
+            <p class="text-slate-500">FAANG-oriented prep</p>
+          </div>
+          <div>
+            <p class="font-semibold">Cloud (AWS)</p>
+            <p class="text-slate-500">Scalable deployments</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: “Demo card” similar in spirit to Wispr’s example -->
+      <div class="fade-in lg:justify-self-end">
+        <div class="bg-white border border-slate-200 rounded-3xl p-5 shadow-sm space-y-4 max-w-md mx-auto">
+          <div class="flex items-center justify-between">
+            <p class="text-xs font-medium text-slate-500 uppercase">Project Snapshot</p>
+            <span class="inline-flex items-center gap-1 text-[11px] px-2 py-1 rounded-full bg-emerald-50 text-emerald-700">
+              • Live Demo Ready
+            </span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 text-xs">
+            <div class="space-y-2">
+              <p class="font-semibold text-slate-700 text-[11px] uppercase">Raw Idea</p>
+              <div class="rounded-2xl border border-slate-200 bg-slate-50 px-3 py-2 text-[11px] text-slate-600">
+                “I want an app where people can upload financial docs and get
+                smart tax insights with an AI chatbot…”
+              </div>
+            </div>
+            <div class="space-y-2">
+              <p class="font-semibold text-slate-700 text-[11px] uppercase">Built Outcome</p>
+              <div class="rounded-2xl border border-emerald-100 bg-emerald-50 px-3 py-2 text-[11px] text-emerald-800">
+                I built a <strong>Digital CA + ITR Filing</strong> platform
+                (MERN + AI) with document parsing, personalized tax reports,
+                and an integrated assistant for queries.
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2 text-[11px]">
+            <div class="flex -space-x-1">
+              <div class="w-6 h-6 rounded-full bg-slate-900/90 border border-white flex items-center justify-center text-[10px] text-white">AI</div>
+              <div class="w-6 h-6 rounded-full bg-slate-800/80 border border-white flex items-center justify-center text-[10px] text-white">M</div>
+              <div class="w-6 h-6 rounded-full bg-slate-700/80 border border-white flex items-center justify-center text-[10px] text-white">C</div>
+            </div>
+            <p class="text-slate-500">Stack: MERN · LLM · AWS</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- “Used by” / Tech stack logo wall -->
+    <section id="skills" class="fade-in">
+      <p class="text-xs font-medium text-slate-500 uppercase mb-3">
+        Tools I build with
+      </p>
+      <div class="flex flex-wrap gap-3 items-center text-xs">
+        <span class="px-3 py-1 rounded-full bg-white border border-slate-200">React</span>
+        <span class="px-3 py-1 rounded-full bg-white border border-slate-200">Node.js</span>
+        <span class="px-3 py-1 rounded-full bg-white border border-slate-200">MongoDB</span>
+        <span class="px-3 py-1 rounded-full bg-white border border-slate-200">Express</span>
+        <span class="px-3 py-1 rounded-full bg-white border border-slate-200">AWS</span>
+        <span class="px-3 py-1 rounded-full bg-white border border-slate-200">Git & GitHub</span>
+        <span class="px-3 py-1 rounded-full bg-white border border-slate-200">LLMs / LangChain</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION (like feature blocks) -->
+    <section id="projects" class="space-y-6 fade-in">
+      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
+        <div>
+          <h2 class="text-2xl font-semibold tracking-tight">Highlighted Projects</h2>
+          <p class="text-sm text-slate-600 max-w-md">
+            A selection of AI-integrated and full-stack applications showcasing real-world problem solving.
+          </p>
+        </div>
+        <a href="#" class="text-xs text-slate-500 underline underline-offset-4 hover:text-slate-700">
+          View full project list →
+        </a>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-5">
+        <!-- Project 1 -->
+        <article class="bg-white border border-slate-200 rounded-3xl p-5 shadow-sm hover:shadow-md transition">
+          <p class="text-[11px] font-semibold uppercase text-emerald-600 mb-1">
+            AI · FinTech
+          </p>
+          <h3 class="font-semibold mb-1">
+            Digital CA – Smart ITR Filing Platform
+          </h3>
+          <p class="text-sm text-slate-600 mb-3">
+            MERN + AI platform that helps users file all types of ITR forms,
+            generate personalized financial reports, and get tax-saving insights
+            via a chatbot interface.
+          </p>
+          <p class="text-[11px] text-slate-500 mb-3">
+            Built with: React, Node.js, MongoDB, JWT auth, LangChain, AWS.
+          </p>
+          <div class="flex items-center justify-between text-xs">
+            <span class="inline-flex items-center gap-1 text-slate-500">
+              ✅ End-to-end architecture & deployment
+            </span>
+            <a href="#" class="inline-flex items-center gap-1 text-slate-700 hover:text-slate-900">
+              Case study →
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="bg-white border border-slate-200 rounded-3xl p-5 shadow-sm hover:shadow-md transition">
+          <p class="text-[11px] font-semibold uppercase text-indigo-600 mb-1">
+            AI · Productivity
+          </p>
+          <h3 class="font-semibold mb-1">
+            NeuroID – Cognitive Identity & Productivity Platform
+          </h3>
+          <p class="text-sm text-slate-600 mb-3">
+            Full-stack system that integrates biometrics, personalized
+            recommendations, and analytics dashboards to help users understand
+            and optimize their focus and learning patterns.
+          </p>
+          <p class="text-[11px] text-slate-500 mb-3">
+            MERN stack, ML models, DevOps pipeline, AWS hosting.
+          </p>
+          <div class="flex items-center justify-between text-xs">
+            <span class="inline-flex items-center gap-1 text-slate-500">
+              ⚙ System design & scaling focus
+            </span>
+            <a href="#" class="inline-flex items-center gap-1 text-slate-700 hover:text-slate-900">
+              View details →
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE / ABOUT SECTION -->
+    <section id="about" class="grid lg:grid-cols-2 gap-10 items-start fade-in">
+      <div class="space-y-3">
+        <h2 class="text-2xl font-semibold tracking-tight">About Me</h2>
+        <p class="text-sm text-slate-600">
+          I’m an MCA (AI/ML) student focused on becoming a FAANG-level
+          Software Engineer. My core stack is <strong>MERN</strong> plus
+          <strong>cloud (AWS)</strong>, with serious attention to
+          <strong>DSA, system design, and clean architecture.</strong>
+        </p>
+        <p class="text-sm text-slate-600">
+          I love building products that feel like Wispr-style SaaS:
+          fast, minimal, and actually useful — especially when they combine
+          voice, AI, or automation to save people time.
+        </p>
+      </div>
+
+      <div class="space-y-3">
+        <h3 class="text-sm font-semibold text-slate-700 uppercase">Focus areas</h3>
+        <ul class="text-sm text-slate-600 space-y-1">
+          <li>• Full-stack web development with React & Node.js</li>
+          <li>• Building AI-augmented applications (LLMs, vector DBs)</li>
+          <li>• Scalable backend design and cloud deployment</li>
+          <li>• Interview-oriented DSA & low-level fundamentals</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT / CTA -->
+    <section id="contact" class="fade-in">
+      <div class="bg-slate-900 text-slate-50 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+        <div>
+          <h2 class="text-xl font-semibold mb-1">
+            Let’s build something together.
+          </h2>
+          <p class="text-sm text-slate-300 max-w-md">
+            Looking for a developer who understands AI, full-stack, and cloud?
+            Reach out for internships, freelance projects, or collaborations.
+          </p>
+        </div>
+        <div class="space-y-2 text-sm">
+          <a href="mailto:youremail@example.com" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-50 text-slate-900 font-medium hover:bg-slate-200 transition">
+            Email Me
+          </a>
+          <div class="flex gap-3 text-xs text-slate-300">
+            <a href="#" class="hover:text-white">GitHub</a>
+            <span>·</span>
+            <a href="#" class="hover:text-white">LinkedIn</a>
+            <span>·</span>
+            <a href="#" class="hover:text-white">Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-200 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <p>© <span id="year"></span> Himanshu Gohil. All rights reserved.</p>
+      <p>Built with ❤️ using HTML · Tailwind · JS</p>
+    </div>
+  </footer>
+
+  <!-- Simple JS to reveal .fade-in elements on scroll & set year -->
+  <script>
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
